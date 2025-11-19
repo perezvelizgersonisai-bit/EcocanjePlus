@@ -1,0 +1,443 @@
+/* --- PALETA DE COLORES ECOCANJE+ --- */
+:root {
+    --color-fondo: #F2ECE4;
+    --color-verde-principal: #267302;
+    --color-verde-secundario: #5F8C32;
+    --color-azul-oscuro: #010A26;
+    --color-azul-gris: #152F40;
+    --color-blanco: #ffffff;
+}
+
+/* --- ESTILOS GLOBALES --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-azul-gris);
+    line-height: 1.6;
+    padding-top: 80px; /* Alto fijo del header para compensar */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    color: var(--color-azul-oscuro);
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+p {
+    margin-bottom: 15px;
+}
+
+/* --- HEADER Y NAVEGACIÓN --- */
+header {
+    background: var(--color-blanco);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    padding: 15px 5%;
+    position: fixed; /* Cambiado a 'fixed' */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* --- Estilo para la imagen del logo --- */
+nav .logo img {
+    height: 60px; /* 50px es un buen tamaño estándar */
+    width: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-verde-principal);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+nav .logo i {
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--color-azul-gris);
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--color-verde-principal);
+}
+
+/* --- BARRA DE PUNTOS DEL USUARIO --- */
+#user-info-bar {
+    display: none; /* Oculto por defecto */
+    background-color: var(--color-verde-principal);
+    color: var(--color-blanco);
+    padding: 10px 5%;
+    text-align: right;
+    font-weight: bold;
+    
+    /* Fijado debajo del header */
+    position: fixed;
+    top: 80px; /* Alto del header */
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+/* Ajuste para el body cuando la barra de puntos está visible */
+body.bar-visible {
+    padding-top: 125px; /* Alto del header + alto de la barra de puntos */
+}
+
+#user-puntos-display {
+    margin-left: 10px;
+    padding: 5px 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+}
+
+/* --- BOTONES --- */
+.btn {
+    display: inline-block;
+    background-color: var(--color-verde-principal);
+    color: var(--color-blanco) !important;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    background-color: var(--color-verde-secundario);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary {
+    background-color: var(--color-azul-gris);
+}
+.btn-secondary:hover {
+    background-color: var(--color-azul-oscuro);
+}
+
+.btn-canjear {
+    background-color: var(--color-verde-secundario);
+    font-size: 0.9rem;
+    padding: 8px 15px;
+}
+
+/* --- SECCIONES DE PÁGINA --- */
+.section {
+    padding: 60px 20px;
+}
+.section-dark {
+    background-color: var(--color-blanco);
+}
+.text-center {
+    text-align: center;
+}
+
+/* --- HERO SECTION --- */
+        .hero {
+            /* ESTE ES EL CAMBIO: Ahora usa tu imagen local */
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('img/hero-bg.png');
+            background-size: cover;
+            background-position: center;
+            /* Quitamos el color: blanco de aquí */
+            padding: 120px 20px; /* Padding ajustado */
+            text-align: center;
+        }
+
+        /* --- Estilos para el texto del Hero --- */
+        .hero h1,
+        .hero p {
+            /* El color de texto vuelve a ser el azul oscuro (por defecto) */
+            color: var(--color-azul-oscuro);
+            
+            /* --- INICIO DE LA MEJORA --- */
+            background-color: var(--color-fondo); /* El fondo color crema */
+            padding: 10px 20px;   /* Espacio interno para que el texto "respire" */
+            border-radius: 8px;     /* Esquinas redondeadas */
+            display: inline-block;  /* El fondo solo ocupa el ancho del texto */
+            /* --- FIN DE LA MEJORA --- */
+        }
+        
+        /* Añadimos un estilo extra solo para el h1 para que no se vea
+           tan pegado al párrafo de abajo.
+        */
+        .hero h1 {
+            margin-bottom: 25px !important; 
+        }
+
+        /* --- Arreglo para el botón del Hero --- */
+        .hero .btn {
+            display: block; /* Esto lo obliga a tomar su propia línea */
+            margin: 30px auto 0; /* Añade 30px de espacio arriba y lo centra */
+            
+            /* Opcional: define un ancho máximo para que no se vea raro */
+            max-width: 300px;
+        }
+        
+/* --- "CÓMO FUNCIONA" --- */
+.how-it-works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+.step-card {
+    background: var(--color-blanco);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+.step-card span {
+    display: block;
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--color-verde-principal);
+}
+
+/* --- TABLA DE PUNTOS --- */
+.points-table {
+    width: 80%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.points-table th, .points-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-fondo);
+}
+.points-table th {
+    background-color: var(--color-azul-oscuro);
+    color: var(--color-blanco);
+}
+.points-table td:last-child {
+    font-weight: bold;
+    color: var(--color-verde-principal);
+    font-size: 1.2rem;
+    text-align: right;
+}
+
+/* --- GRIDS (Planes, Tienda, Equipo) --- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: var(--color-blanco);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+}
+
+.plan-card.premium {
+    border: 3px solid var(--color-verde-principal);
+}
+.plan-card h3 { font-size: 2rem; }
+.plan-card .price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--color-verde-principal);
+    margin-bottom: 20px;
+}
+.plan-card ul {
+    list-style: '✔';
+    margin-left: 20px;
+    margin-bottom: 30px;
+}
+.plan-card ul li { margin-bottom: 10px; padding-left: 10px; }
+.plan-card .btn { width: 100%; text-align: center; }
+
+/* --- PANEL DE SIMULACIÓN (para admin) --- */
+.simulation-form {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: end;
+}
+.simulation-form select, .simulation-form input {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+/* --- TIENDA --- */
+.product-card {
+    position: relative;
+}
+.product-image {
+    width: 100%;
+    height: 220px;
+    background-color: var(--color-azul-gris);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-blanco);
+    font-size: 3rem;
+}
+.product-card-content { padding-top: 20px; }
+.product-card .price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--color-verde-secundario);
+    margin-bottom: 15px;
+}
+.product-card .points-cost {
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--color-verde-principal);
+    margin-bottom: 15px;
+}
+.product-card .btn { margin-right: 10px; }
+
+/* --- CLASES DE JAVASCRIPT --- */
+        .hidden {
+            display: none;
+        }
+
+.premium-only {
+    border: 3px solid var(--color-verde-principal);
+    background: #f0fff0;
+}
+.premium-only::before {
+    content: "Exclusivo Premium";
+    display: block;
+    background: var(--color-verde-principal);
+    color: var(--color-blanco);
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px 5px 0 0;
+}
+
+/* --- ADMIN PANEL --- */
+.admin-panel {
+    background-color: var(--color-azul-oscuro);
+    color: var(--color-blanco);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.admin-panel h3 {
+    color: var(--color-blanco);
+}
+
+.admin-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.admin-controls select, .admin-controls input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--color-azul-gris);
+    color: var(--color-blanco);
+    margin-top: 60px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    body {
+        padding-top: 150px; /* Aumenta el padding para el header de 2 líneas */
+    }
+    .how-it-works-grid {
+        grid-template-columns: 1fr;
+    }
+    .points-table {
+        width: 100%;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav .logo {
+        margin-bottom: 15px;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+    .simulation-form {
+        grid-template-columns: 1fr;
+    }
+    .admin-controls {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+    /* Ajuste para grid de planes de suscripción */
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+    /* Ajuste para grid de panel de usuario */
+    .panel-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCanje+ | Tu cambio empieza con un canje</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="user-info-bar" class="hidden">
+        <span>Plan: <span id="user-plan-display"></span></span> | 
+        <span>Mis Ecopuntos: <span id="user-puntos-display">0</span></span>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="EcoCanje+ Logo"></a>
+            
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li id="nav-suscripciones"><a href="suscripciones.html">Suscripciones</a></li>
+                <li id="nav-panel" class="hidden"><a href="panel.html">Mi Panel</a></li>
+                <li id="nav-tienda" class="hidden"><a href="tienda.html">Tienda</a></li>
+                <li id="nav-logout" class="hidden"><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Tu cambio empieza con un canje.</h1>
+                <p>Transformamos tus desechos en recompensas. Únete a la comunidad que recicla y gana.</p>
+                <a href="suscripciones.html" class="btn">¡ÚNETE AL CAMBIO!</a>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="section container text-center">
+            <h2>¿Cómo Funciona?</h2>
+            <div class="how-it-works-grid">
+                <div class="step-card">
+                    <span>1</span>
+                    <h3>Regístrate</h3>
+                    <p>Elige un plan (Gratis o Premium) y crea tu cuenta en segundos.</p>
+                </div>
+                <div class="step-card">
+                    <span>2</span>
+                    <h3>Entrega y Gana</h3>
+                    <p>Tráenos tus desechos (o los recogemos si eres Premium) y acumula Ecopuntos.</p>
+                </div>
+                <div class="step-card">
+                    <span>3</span>
+                    <h3>Canjea y Disfruta</h3>
+                    <p>Usa tus Ecopuntos para comprar merch, composta, macetas y más en nuestra tienda.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="products" class="section section-dark text-center">
+            <div class="container">
+                <h2>De Basura a Tesoro</h2>
+                <p>No solo reciclamos, ¡transformamos! Convertimos botellas en macetas y orgánicos en composta.</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="product-image">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3>Macetas 100% Recicladas</h3>
+                        <p>Hechas del plástico que recolectamos.</p>
+                    </div>
+                    <div class="card">
+                        <div class="product-image">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <h3>Composta 100% Orgánica</h3>
+                        <p>Nutrición pura para tu jardín desde tus desechos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="points" class="section container text-center">
+            <h2>¿Cuántos Puntos Ganas?</h2>
+            <table class="points-table">
+                <thead>
+                    <tr>
+                        <th>Material</th>
+                        <th>Puntos (Plan Gratis)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Plásticos</td>
+                        <td>10 Puntos</td>
+                    </tr>
+                    <tr>
+                        <td>Papel / Cartón</td>
+                        <td>8 Puntos</td>
+                    </tr>
+                    <tr>
+                        <td>Latas / Aluminio</td>
+                        <td>15 Puntos</td>
+                    </tr>
+                    <tr>
+                        <td>Vidrio</td>
+                        <td>5 Puntos</td>
+                    </tr>
+                    <tr>
+                        <td>Residuos Orgánicos</td>
+                        <td>12 Puntos</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center; background: #f9f9f9;">
+                            <strong>¡Los Socios Premium ganan DOBLE de puntos!</strong>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 EcoCanje+. Tu cambio empieza con un canje.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

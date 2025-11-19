@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | EcoCanje+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="user-info-bar" class="hidden">
+        <span>Plan: <span id="user-plan-display"></span></span> | 
+        <span>Mis Ecopuntos: <span id="user-puntos-display">0</span></span>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="EcoCanje+ Logo"></a>
+            
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li id="nav-suscripciones"><a href="suscripciones.html">Suscripciones</a></li>
+                <li id="nav-panel" class="hidden"><a href="panel.html">Mi Panel</a></li>
+                <li id="nav-tienda" class="hidden"><a href="tienda.html">Tienda</a></li>
+                <li id="nav-logout" class="hidden"><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="shop" class="section container">
+            <div id="tienda-logged-out-view" class="hidden text-center">
+                <h2>Bienvenido a la Tienda</h2>
+                <p>Para ver nuestros productos y canjear puntos, necesitas una cuenta.</p>
+                <a href="suscripciones.html" class="btn">Registrarme Ahora</a>
+            </div>
+
+            <div id="tienda-view" class="hidden">
+                <h1 class="text-center">Tienda EcoCanje+</h1>
+                <p class="text-center">Usa tus Ecopuntos para canjear productos o cómpralos directamente.</p>
+                <p class="text-center" style="font-size: 1.5rem; font-weight: bold;">Tus Puntos: <span id="puntos-display-tienda" style="color: var(--color-verde-principal);">0</span></p>
+
+                <h2 style="margin-top: 40px;">Productos Eco (Hechos por Nosotros)</h2>
+                <div class="card-grid">
+                    <div class="card product-card premium-only">
+                        <div class="product-image">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="product-card-content">
+                            <h3>Maceta de Plástico Reciclado</h3>
+                            <div class="price">$2.50</div>
+                            <div class="points-cost">250 Puntos</div>
+                            <button class="btn btn-canjear" data-cost="250">Canjear</button>
+                        </div>
+                    </div>
+                    <div class="card product-card">
+                        <div class="product-image">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <div class="product-card-content">
+                            <h3>Composta Orgánica (1 KG)</h3>
+                            <div class="price">$1.00</div>
+                            <div class="points-cost">100 Puntos</div>
+                            <button class="btn btn-canjear" data-cost="100">Canjear</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 style="margin-top: 40px;">Merch Oficial</h2>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <div class="product-image">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <div class="product-card-content">
+                            <h3>Camiseta Oficial</h3>
+                            <div class="price">$12.00</div>
+                            <div class="points-cost">1200 Puntos</div>
+                            <button class="btn btn-canjear" data-cost="1200">Canjear</button>
+                        </div>
+                    </div>
+                    <div class="card product-card">
+                        <div class="product-image">
+                            <i class="fas fa-hat-cowboy"></i>
+                        </div>
+                        <div class="product-card-content">
+                            <h3>Gorra Oficial</h3>
+                            <div class="price">$8.00</div>
+                            <div class="points-cost">800 Puntos</div>
+                            <button class="btn btn-canjear" data-cost="800">Canjear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 EcoCanje+. Tu cambio empieza con un canje.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

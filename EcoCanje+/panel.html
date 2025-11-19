@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Panel | EcoCanje+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="user-info-bar" class="hidden">
+        <span>Plan: <span id="user-plan-display"></span></span> | 
+        <span>Mis Ecopuntos: <span id="user-puntos-display">0</span></span>
+    </div>
+
+   <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="EcoCanje+ Logo"></a>
+            
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li id="nav-suscripciones"><a href="suscripciones.html">Suscripciones</a></li>
+                <li id="nav-panel" class="hidden"><a href="panel.html">Mi Panel</a></li>
+                <li id="nav-tienda" class="hidden"><a href="tienda.html">Tienda</a></li>
+                <li id="nav-logout" class="hidden"><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="panel" class="section container">
+            <div id="panel-logged-out-view" class="hidden text-center">
+                <h2>Acceso Denegado</h2>
+                <p>Necesitas una cuenta para ver tu panel.</p>
+                <a href="suscripciones.html" class="btn">Registrarme Ahora</a>
+            </div>
+            
+            <div id="panel-view" class="hidden">
+                <h1 class="text-center">Mi Panel</h1>
+                
+                <div class="card-grid panel-grid" style="grid-template-columns: 1fr; max-width: 600px; margin: 0 auto;">
+                    
+                    <div class="card text-center" style="background-color: var(--color-azul-oscuro); color: var(--color-blanco);">
+                        <h3 style="color: var(--color-blanco);">Mis GreenPoints</h3>
+                        <div id="puntos-display" style="font-size: 4rem; font-weight: bold; line-height: 1; margin: 10px 0;">0</div>
+                        <p>Plan: <span id="plan-display" style="font-weight: bold; text-transform: capitalize;"></span></p>
+                    </div>
+                    
+                    <div class="card text-center">
+                        <p>Aquí puedes ver tu estado actual. La asignación de puntos se hace en nuestros centros de acopio.</p>
+                        <p>(En esta demo, el admin puede sumar puntos con Ctrl+Shift+A)</p>
+                    </div>
+                </div>
+
+                <div id="admin-panel" class="admin-panel hidden">
+                    <h3 class="text-center">Panel de Administración</h3>
+                    
+                    <div class="card" style="background: var(--color-azul-gris); margin-bottom: 20px;">
+                        <h3 style="color: var(--color-blanco);">Simular Entrega de Puntos</h3>
+                        <p style="color: var(--color-fondo);">Suma puntos al usuario actual simulando una entrega.</p>
+                        <div class="simulation-form">
+                            <div>
+                                <label for="material-select" style="color: var(--color-blanco);">Tipo de Material</label>
+                                <select id="material-select">
+                                    <option value="10">Plásticos (10 Pts)</option>
+                                    <option value="8">Papel / Cartón (8 Pts)</option>
+                                    <option value="15">Latas / Aluminio (15 Pts)</option>
+                                    <option value="5">Vidrio (5 Pts)</option>
+                                    <option value="12">Residuos Orgánicos (12 Pts)</option>
+                                </select>
+                            </div>
+                            <button id="add-puntos-btn" class="btn">Sumar Puntos</button>
+                        </div>
+                        <p id="bonus-message" class="hidden" style="color: var(--color-verde-secundario); font-weight: bold; margin-top: 10px;">¡Usuario es EcoPlus, los puntos se duplicarán!</p>
+                    </div>
+                    
+                    <div class="admin-controls">
+                        <div>
+                            <label for="admin-points" style="color: var(--color-blanco);">Puntos a Asignar (Manual):</label>
+                            <input type="number" id="admin-points" value="100">
+                        </div>
+                        <button id="admin-add-points" class="btn" style="align-self: end;">Asignar Puntos</button>
+                        <div>
+                            <label style="color: var(--color-blanco);">Control de Plan:</label>
+                            <button id="admin-toggle-premium" class="btn btn-secondary" style="width: 100%;">Cambiar Estado de Suscripción</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 EcoCanje+. Tu cambio empieza con un canje.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

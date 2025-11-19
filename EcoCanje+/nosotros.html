@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | EcoCanje+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="user-info-bar" class="hidden">
+        <span>Plan: <span id="user-plan-display"></span></span> | 
+        <span>Mis Ecopuntos: <span id="user-puntos-display">0</span></span>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="EcoCanje+ Logo"></a>
+            
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li id="nav-suscripciones"><a href="suscripciones.html">Suscripciones</a></li>
+                <li id="nav-panel" class="hidden"><a href="panel.html">Mi Panel</a></li>
+                <li id="nav-tienda" class="hidden"><a href="tienda.html">Tienda</a></li>
+                <li id="nav-logout" class="hidden"><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="section container">
+            <h1 class="text-center">El Equipo de EcoCanje+</h1>
+            
+            <h2 style="margin-top: 40px;">Nuestra Misión</h2>
+            <p>Fomentar una cultura de reciclaje justa y accesible, recompensando a las personas por sus buenas acciones y transformando desechos en recursos valiosos.</p>
+
+            <h2>Nuestra Visión</h2>
+            <p>Ser el movimiento líder que demuestre que la sostenibilidad puede ser rentable y divertida, creando un ciclo perfecto donde nada se desperdicia y todos ganan.</p>
+
+            <h2 style="margin-top: 40px;" class="text-center">El EcoTeam</h2>
+            <div class="card-grid">
+                
+                <div class="card text-center">
+                    <div class="product-image" style="border-radius: 50%; width: 150px; height: 150px; margin: 0 auto; background-color: var(--color-azul-gris);">
+                        <img src="img/Genesis.jpeg" alt="Foto de Genesis" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <h3>Genesis</h3>
+                    <p>Directora general</p>
+                </div>
+                
+                 <div class="card text-center">
+                    <div class="product-image" style="border-radius: 50%; width: 150px; height: 150px; margin: 0 auto; background-color: var(--color-azul-gris);">
+                        <img src="img/Andrea.jpeg" alt="Foto de Andrea" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <h3>Andrea</h3>
+                    <p>Marketing y diseño publicitario</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div class="product-image" style="border-radius: 50%; width: 150px; height: 150px; margin: 0 auto; background-color: var(--color-azul-gris);">
+                        <img src="img/Herson.jpeg" alt="Foto de Herson" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <h3>Herson</h3>
+                    <p>Gerente de producción</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div class="product-image" style="border-radius: 50%; width: 150px; height: 150px; margin: 0 auto; background-color: var(--color-azul-gris);">
+                        <img src="img/Lili.jpeg" alt="Foto de Liliana" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <h3>Liliana</h3>
+                    <p>Administrador financiero</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div class="product-image" style="border-radius: 50%; width: 150px; height: 150px; margin: 0 auto; background-color: var(--color-azul-gris);">
+                        <img src="img/Samuel.jpeg" alt="Foto de Samuel" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <h3>Samuel</h3>
+                    <p>Desarrollador de la web y soporte técnico</p>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 EcoCanje+. Tu cambio empieza con un canje.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

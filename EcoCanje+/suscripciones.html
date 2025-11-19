@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suscripciones | EcoCanje+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="user-info-bar" class="hidden">
+        <span>Plan: <span id="user-plan-display"></span></span> | 
+        <span>Mis Ecopuntos: <span id="user-puntos-display">0</span></span>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="EcoCanje+ Logo"></a>
+            
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li id="nav-suscripciones"><a href="suscripciones.html">Suscripciones</a></li>
+                <li id="nav-panel" class="hidden"><a href="panel.html">Mi Panel</a></li>
+                <li id="nav-tienda" class="hidden"><a href="tienda.html">Tienda</a></li>
+                <li id="nav-logout" class="hidden"><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="subscriptions" class="section container">
+            <div id="suscripcion-view">
+                <h1 class="text-center">Elige tu Plan</h1>
+                <p class="text-center">Empieza a ganar hoy mismo. (Haz clic en un plan para "iniciar sesión".)</p>
+
+                <div class="card-grid plans-grid" style="grid-template-columns: 1fr 1fr; max-width: 900px; margin: 40px auto;">
+                    
+                    <div class="card plan-card">
+                        <h3>Plan Eco</h3>
+                        <div class="price">$0</div>
+                        <ul>
+                            <li>Acumulación de puntos estándar</li>
+                            <li>Canje de puntos en tienda</li>
+                            <li>Entrega en punto de acopio</li>
+                        </ul>
+                        <button id="select-gratis" class="btn btn-secondary">Simular Registro Gratis</button>
+                    </div>
+
+                    <div class="card plan-card premium">
+                        <h3>Plan EcoPlus</h3>
+                        <div class="price">$3.99<span style="font-size: 1rem; color: #555;">/mes</span></div>
+                        <ul>
+                            <li><strong>¡DOBLE de puntos!</strong></li>
+                            <li><strong>Recolección a domicilio</strong></li>
+                            <li>Acceso anticipado a productos exclusivos</li>
+                            <li>Canje de puntos en tienda</li>
+                        </ul>
+                        <button id="select-premium" class="btn">Simular Suscripción Premium</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="suscripcion-loggedin-view" class="hidden text-center">
+                <h2>Ya eres parte de EcoCanje+.</h2>
+                <p>Ve a "Mi Panel" para ver tus puntos o a la "Tienda" para canjearlos.</p>
+                <a href="panel.html" class="btn">Ir a Mi Panel</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 EcoCanje+. Tu cambio empieza con un canje.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
